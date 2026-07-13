@@ -209,5 +209,55 @@ text-align:center;
 <footer style="text-align:center;padding:20px;color:#888;">
 © 2026 PS FF CLUB • All Rights Reserved
 </footer>
+  <!-- LIVE TOURNAMENT -->
+<h2 class="section-title">🔥 Live Tournament</h2>
+
+<div class="card">
+<h3>BR Squad Championship</h3>
+<p>⏰ Starts: Today 8:00 PM</p>
+<p>💵 Prize Pool: ৳5000</p>
+<p style="color:#00ff66;font-weight:bold;">🟢 Registration Open</p>
+<button>Register Now</button>
+</div>
+
+<!-- COUNTDOWN -->
+<h2 class="section-title">⏳ Tournament Countdown</h2>
+
+<div class="card">
+<h3 id="countdown">Loading...</h3>
+</div>
+
+<!-- NEWS -->
+<h2 class="section-title">📰 Latest News</h2>
+
+<div class="card">
+<p>🔥 New Weekly Tournament has been announced.</p>
+<p>🎁 Top 10 players will receive bonus rewards.</p>
+</div>
+
+<script>
+function updateCountdown(){
+const eventDate=new Date();
+eventDate.setHours(20,0,0,0);
+
+const now=new Date();
+let diff=eventDate-now;
+
+if(diff<0){
+document.getElementById("countdown").innerHTML="Tournament Started!";
+return;
+}
+
+const h=Math.floor(diff/1000/60/60);
+const m=Math.floor((diff/1000/60)%60);
+const s=Math.floor((diff/1000)%60);
+
+document.getElementById("countdown").innerHTML=
+h+"h "+m+"m "+s+"s";
+}
+
+setInterval(updateCountdown,1000);
+updateCountdown();
+</script>
 </body>
 </html>
