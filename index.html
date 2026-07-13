@@ -1,35 +1,175 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PS FF CLUB</title>
+
 <style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
 body{
-  margin:0;
-  background:#111;
-  color:white;
-  font-family:Arial;
-  text-align:center;
+background:#0d0d0d;
+color:#fff;
+padding-bottom:80px;
 }
-h1{
-  color:red;
-  margin-top:60px;
+
+header{
+background:#111;
+padding:18px;
+text-align:center;
+border-bottom:2px solid red;
+box-shadow:0 0 15px rgba(255,0,0,.4);
 }
-button{
-  background:red;
-  color:white;
-  border:none;
-  padding:12px 25px;
-  border-radius:10px;
-  font-size:18px;
+
+header h1{
+color:#ff2a2a;
+font-size:28px;
+}
+
+header p{
+color:#bbb;
+font-size:14px;
+margin-top:5px;
+}
+
+.banner{
+margin:15px;
+padding:25px;
+border-radius:15px;
+background:linear-gradient(135deg,#ff0000,#600000);
+text-align:center;
+}
+
+.banner h2{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.banner button{
+padding:12px 30px;
+background:#fff;
+color:red;
+border:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.wallet{
+margin:15px;
+background:#171717;
+padding:18px;
+border-radius:15px;
+border:1px solid #333;
+}
+
+.wallet h3{
+color:#ff3c3c;
+}
+
+.wallet h1{
+margin-top:10px;
+}
+
+.section-title{
+margin:20px 15px 10px;
+font-size:20px;
+color:#ff3c3c;
+}
+
+.card{
+margin:15px;
+background:#1a1a1a;
+padding:15px;
+border-radius:15px;
+border:1px solid #333;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+color:#bbb;
+margin-bottom:15px;
+}
+
+.card button{
+width:100%;
+padding:12px;
+background:red;
+color:#fff;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+.bottom-nav{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:65px;
+background:#111;
+display:flex;
+justify-content:space-around;
+align-items:center;
+border-top:2px solid red;
+}
+
+.bottom-nav a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+text-align:center;
 }
 </style>
+
 </head>
 <body>
 
+<header>
 <h1>PS FF CLUB</h1>
-<p>Welcome to PS FF CLUB Official Website</p>
+<p>বাংলাদেশের প্রিমিয়াম Free Fire Tournament Platform</p>
+</header>
 
-<button>Join Tournament</button>
+<div class="banner">
+<h2>🔥 Welcome Player</h2>
+<p>Daily Custom & Tournament Available</p>
+<br>
+<button>Join Now</button>
+</div>
+
+<div class="wallet">
+<h3>💰 Wallet</h3>
+<h1>৳ 0.00</h1>
+</div>
+
+<h2 class="section-title">🏆 Live Tournament</h2>
+
+<div class="card">
+<h3>BR Squad Match</h3>
+<p>Entry: Free | Prize: ৳500</p>
+<button>Join Match</button>
+</div>
+
+<div class="card">
+<h3>CS 4v4 Match</h3>
+<p>Entry: ৳20 | Prize: ৳1000</p>
+<button>Join Match</button>
+</div>
+
+<div class="bottom-nav">
+<a href="#">🏠<br>Home</a>
+<a href="#">🏆<br>Match</a>
+<a href="#">💰<br>Wallet</a>
+<a href="#">👤<br>Profile</a>
+</div>
 
 </body>
 </html>
